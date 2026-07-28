@@ -1,0 +1,76 @@
+/* Ocean Background */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #6dd5fa, #2980b9);
+    background-image:
+        url("https://www.transparenttextures.com/patterns/waves.png");
+    color: #03396c;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+    text-shadow: 3px 3px 6px #003366;
+    margin-bottom: 30px;
+}
+
+/* Table */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.92);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+
+/* Headers */
+th {
+    background: #0077b6;
+    color: white;
+    padding: 15px;
+    font-size: 1.2rem;
+}
+
+/* Cells */
+td {
+    padding: 15px;
+    border-bottom: 1px solid #cce7f0;
+}
+
+/* Zebra stripes */
+tr:nth-child(even) {
+    background: #e0f7fa;
+}
+
+tr:hover {
+    background: #caf0f8;
+    transform: scale(1.01);
+    transition: .2s;
+}
+
+/* Links */
+a {
+    color: #0077b6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff6f00;
+    text-decoration: underline;
+}
+
+/* Fun ocean emojis */
+h1::before {
+    content: "🐬 ";
+}
+
+h1::after {
+    content: " 🐠🐳";
+}
